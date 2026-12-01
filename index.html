@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Countryle - Descubra o País</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div id="game-container">
+    <h1>Countryle</h1>
+    <p>Tente adivinhar o país em 6 tentativas!</p>
+
+    <div id="input-area">
+      <input type="text" id="guess-input" list="countries-list" placeholder="Digite um país">
+      <datalist id="countries-list"></datalist>
+      <button id="submit-guess">Enviar</button>
+    </div>
+
+    <div id="error-message"></div>
+
+    <div id="attempts-container"></div>
+
+    <div id="target-country" class="hidden">
+      <h2>O país era: <span id="target-name"></span></h2>
+      <div id="target-info"></div>
+    </div>
+    <button type="button" id="theme-toggle" aria-label="Alternar tema">🌓 Tema</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
